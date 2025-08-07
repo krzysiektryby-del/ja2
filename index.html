@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transport KRIS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🚚 Transport KRIS</div>
+    <nav>
+      <a href="#about" class="nav-link" data-key="about">About</a>
+      <a href="#services" class="nav-link" data-key="services">Services</a>
+      <a href="#form" class="nav-link" data-key="order">Order</a>
+      <a href="#contact" class="nav-link" data-key="contact">Contact</a>
+      <select id="languageSwitcher">
+        <option value="en">EN</option>
+        <option value="de">DE</option>
+      </select>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1 data-key="heroTitle">Pharmaceutical Transport</h1>
+      <p data-key="heroSubtitle">Reliable deliveries at controlled temperatures</p>
+    </section>
+    <section id="about">
+      <h2 data-key="about">About Us</h2>
+      <p data-key="aboutText">
+        We specialize in refrigerated pharmaceutical transport (2–8°C and 15–25°C) using VebaBox systems. With 20 years of experience, we've worked with Marken, UPS and Der Kurier.
+      </p>
+    </section>
+    <section id="services">
+      <h2 data-key="services">Our Services</h2>
+      <ul>
+        <li data-key="service1">Local & international deliveries</li>
+        <li data-key="service2">Refrigerated medical transport</li>
+        <li data-key="service3">Express shipments</li>
+      </ul>
+    </section>
+    <section id="form">
+      <h2 data-key="order">Order Transport</h2>
+      <form>
+        <label>Name:<br><input type="text" name="name" required></label><br>
+        <label>Company:<br><input type="text" name="company"></label><br>
+        <label>Pickup Address:<br><input type="text" name="pickup" required></label><br>
+        <label>Delivery Address:<br><input type="text" name="delivery" required></label><br>
+        <label>Temperature Range:<br>
+          <select name="temp">
+            <option>2–8°C</option>
+            <option>15–25°C</option>
+          </select>
+        </label><br>
+        <label>Date & Time:<br><input type="datetime-local" name="datetime" required></label><br>
+        <label>Email:<br><input type="email" name="email" required></label><br>
+        <label>Phone:<br><input type="tel" name="phone"></label><br><br>
+        <button type="submit" class="btn">Send Request</button>
+      </form>
+    </section>
+    <section id="contact">
+      <h2 data-key="contact">Contact</h2>
+      <p>📞 +43 699 10078282</p>
+      <p>✉️ krzysiek.tryby@icloud.com</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Transport KRIS</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
